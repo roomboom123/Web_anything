@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:48:13",
+  "generated_at": "2026-11-30T08:49:02",
   "source": "https://timeetf.co.kr",
   "etf": {
     "idx": 13,
@@ -12,8 +12,8 @@
     "detail_url": "https://timeetf.co.kr/m11_view.php?idx=13&cate="
   },
   "start_date": "2026-03-01",
-  "end_date": "2026-11-29",
-  "requested_days": 274,
-  "valid_days": 184,
-  "latest_response_date": "2026-11-27"
+  "end_date": "2026-11-30",
+  "requested_days": 275,
+  "valid_days": 185,
+  "latest_response_date": "2026-11-30"
 }
